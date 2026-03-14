@@ -175,7 +175,7 @@ class FileProcessor:
                                 "LastName": student.last_name,
                                 "CourseName": student.course_name}
                 data_output.append(student_dict)
-            json.dump(data_output, file)
+            json.dump(data_output, file, indent=2)
             IO.output_student_and_course_names(student_data=student_data)
         except Exception as e:
             message = "Error: There was a problem with writing to the file.\n"
